@@ -1,4 +1,5 @@
 <div align="center">
+<img src="banner.png" alt="Real Estate ERP" width="100%">
 
 # Shah Green Town ERP
 
