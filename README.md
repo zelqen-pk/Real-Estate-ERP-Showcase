@@ -1,2 +1,90 @@
-# Real-Estate-ERP-Showcase
-Professional Real Estate and Property Management Software by Zelqen
+<div align="center">
+
+# Shah Green Town ERP
+
+### Real Estate & Property Management System
+
+Developed by **Zelqen**
+
+![ERP](https://img.shields.io/badge/Real_Estate-ERP-0078D4?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Showcase-success?style=for-the-badge)
+
+</div>
+
+---
+
+## Project Overview
+
+Shah Green Town ERP is a customized real estate management solution designed to simplify property operations, customer management, bookings, installments, and financial reporting.
+
+## Key Features
+
+| Module | Functionality |
+|---|---|
+| Dashboard | Business overview and statistics |
+| Customers | Customer records and management |
+| Plots | Property inventory and availability |
+| Bookings | Property booking management |
+| Installments | Payment schedules and tracking |
+| Brokers | Broker management and commissions |
+| Finance | Income and expense management |
+| Customer Ledger | Customer transaction history |
+| Receipts | Booking and payment receipts |
+| Reports | Business and financial reporting |
+
+## Technology Stack
+
+- Python
+- Windows Desktop Application
+- Database Management
+- PDF Reporting
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Customer Management
+![Customers](customers.png)
+
+### Plot Management
+![Plots](plots.png)
+
+### Booking Management
+![Bookings](bookings.png)
+
+### Installment Management
+![Installments](installments.png)
+
+### Broker Management
+![Brokers](brokers.png)
+
+### Finance & Reports
+![Finance](finance.png)
+
+## Project Demonstration
+
+Product demonstration coming soon.
+
+## Source Code & Licensing
+
+This repository is intended for product demonstration and portfolio purposes only.
+
+The original application source code is maintained privately.
+
+## Developed By
+
+**Zelqen — Software & Technology Solutions**
+
+[Company GitHub](https://github.com/zelqen-pk)
+
+---
+
+<div align="center">
+
+**Building Software. Empowering Businesses.**
+
+Copyright © 2026 Zelqen. All rights reserved.
+
+</div>
