@@ -66,7 +66,9 @@ Shah Green Town ERP is a customized real estate management solution designed to 
 
 ## Project Demonstration
 
-Product demonstration coming soon.
+Explore the Real Estate ERP system developed by Zelqen.
+
+[▶ Watch Product Demo](https://github.com/zelqen-pk/Real-Estate-ERP-Showcase/releases/tag/v1.0)
 
 ## Source Code & Licensing
 
