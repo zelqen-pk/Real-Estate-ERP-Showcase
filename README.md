@@ -43,25 +43,25 @@ Shah Green Town ERP is a customized real estate management solution designed to 
 ## Project Screenshots
 
 ### Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.jpeg)
 
 ### Customer Management
-![Customers](customers.png)
+![Customers](customers.jpeg)
 
 ### Plot Management
-![Plots](plots.png)
+![Plots](plots.jpeg)
 
 ### Booking Management
-![Bookings](bookings.png)
+![Bookings](bookings.jpeg)
 
 ### Installment Management
-![Installments](installments.png)
+![Installments](installments.jpeg)
 
 ### Broker Management
-![Brokers](brokers.png)
+![Brokers](brokers.jpeg)
 
 ### Finance & Reports
-![Finance](finance.png)
+![Finance](finance.jpeg)
 
 ## Project Demonstration
 
